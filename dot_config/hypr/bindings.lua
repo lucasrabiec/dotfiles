@@ -43,6 +43,11 @@ o.bind("SUPER + SHIFT + L", "Swap window to the right", hl.dsp.window.swap({ dir
 o.bind("SUPER + SHIFT + K", "Swap window up", hl.dsp.window.swap({ direction = "u" }))
 o.bind("SUPER + SHIFT + J", "Swap window down", hl.dsp.window.swap({ direction = "d" }))
 
+-- Scroll workspaces on current monitor with SUPER + CTRL + SHIFT + h/l
+-- (CTRL + SHIFT + ALT + h/l is left for tmux window switching)
+o.bind("SUPER + CTRL + SHIFT + H", "Previous workspace", hl.dsp.focus({ workspace = "m-1" }))
+o.bind("SUPER + CTRL + SHIFT + L", "Next workspace", hl.dsp.focus({ workspace = "m+1" }))
+
 -- Toggle split
 o.bind("SUPER + R", "Toggle window split", hl.dsp.layout("togglesplit"))
 

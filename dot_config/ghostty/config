@@ -44,6 +44,9 @@ keybind = control+insert=copy_to_clipboard
 keybind = shift+enter=csi:13;2u
 # Legacy encoding sends Alt+Shift+Enter the same as Alt+Enter; send CSI-u so tmux can match M-S-Enter.
 keybind = alt+shift+enter=csi:13;4u
+# Legacy encoding drops Shift from Ctrl+Alt+Shift+H/L (same as Ctrl+Alt+H/L); send CSI-u so tmux can match C-M-S-h/l.
+keybind = control+alt+shift+h=csi:104;8u
+keybind = control+alt+shift+l=csi:108;8u
 
 ## Scrolling
 keybind = control+alt+u=scroll_page_up
