@@ -68,5 +68,8 @@ o.bind(
 	[[omarchy-launch-terminal bash -c 'tmux has-session 2>/dev/null || { tmux start-server; sleep 1; }; tmux attach || tmux new']]
 )
 
+-- Lock screen with Scroll Lock (Fn + Del on Nova custom keyboard)
+o.bind("Scroll_Lock", "Lock system", "omarchy-system-lock")
+
 -- Restart Hyprland in case of error
 o.bind("SUPER + CTRL + HOME", "Restart Hyperland", "hyprctl dispatch exit && Hyprland")
