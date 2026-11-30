@@ -19,7 +19,9 @@ hl.monitor({ output = "desc:CVT VITURE 0x88888800",        mode = "1920x1200@120
 hl.monitor({ output = "desc:AU Optronics 0x7DB2", mode = "2560x1600@240.00Hz", position = "auto", scale = "1.25" }) -- Laptop
 hl.monitor({ output = "desc:LG Electronics LG ULTRAWIDE 112NTGYBP239", mode = "3440x1440@84.96Hz", position = "auto-left", scale = "auto" }) -- Laptop - extended
 hl.monitor({ output = "desc:Iiyama North America PL2530H 1154384201945", mode = "1920x1080@74.97Hz", position = "auto-right", scale = "auto" }) -- Laptop - extended second
-{{- else }}
+{{- else if eq .chezmoi.hostname "omarchy-pc" }}
 hl.monitor({ output = "DP-1", mode = "2560x1440@239.99Hz", position = "auto", scale = "auto" }) -- PC Center
 hl.monitor({ output = "DP-3", mode = "2560x1440@165Hz", position = "auto", scale = "auto" }) -- PC Right
+{{- else }}
+hl.monitor({ output = "desc:California Institute of Technology 0x1433", mode = "1920x1200@60.00Hz", position = "auto", scale = "1" }) -- Laptop
 {{- end }}

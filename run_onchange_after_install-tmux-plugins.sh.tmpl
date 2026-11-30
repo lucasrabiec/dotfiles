@@ -3,4 +3,21 @@
 # Install TPM plugins whenever tmux.conf changes.
 # tmux.conf hash: {{ include "dot_config/tmux/tmux.conf" | sha256sum }}
 
-"${HOME}/.config/tmux/plugins/tpm/bin/install_plugins"
+set -eu
+
+TPM_DIR="${HOME}/.config/tmux/plugins/tpm"
+
+command -v tmux >/dev/null 2>&1 || exit 0
+[ -x "${TPM_DIR}/bin/install_plugins" ] || exit 0
+
+# TPM reads TMUX_PLUGIN_MANAGER_PATH from the tmux server environment, which is
+# only set once tpm has run inside a server. Use an isolated, config-less server
+# so we don't depend on (or disturb) the user's server, e.g. continuum restore.
+SOCKET="chezmoi-tpm-$$"
+tmux -L "$SOCKET" -f /dev/null new-session -d -s tpm
+trap 'tmux -L "$SOCKET" kill-server >/dev/null 2>&1 || true' EXIT
+tmux -L "$SOCKET" set-environment -g TMUX_PLUGIN_MANAGER_PATH "${HOME}/.config/tmux/plugins/"
+
+# Point TPM's plain `tmux` calls at the isolated server.
+TMUX="$(tmux -L "$SOCKET" display-message -p '#{socket_path}'),0,0" \
+	"${TPM_DIR}/bin/install_plugins"
