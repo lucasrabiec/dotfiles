@@ -29,6 +29,22 @@ refreshPeriod = "168h"
 [".config/omarchy/plugins/gpdenny.linear".pull]
 args = ["--ff-only"]
 
+[".config/omarchy/plugins/blacksheep.calendar"]
+type = "git-repo"
+url = "https://github.com/jonspinks/omarchy-calendar.git"
+refreshPeriod = "168h"
+
+[".config/omarchy/plugins/blacksheep.calendar".pull]
+args = ["--ff-only"]
+
+[".config/omarchy/plugins/io.github.calebhat.weather"]
+type = "git-repo"
+url = "https://github.com/calebhat/omarchy-weather.git"
+refreshPeriod = "168h"
+
+[".config/omarchy/plugins/io.github.calebhat.weather".pull]
+args = ["--ff-only"]
+
 [".local/bin/hypr-session-restore"]
 type = "file"
 url = "https://raw.githubusercontent.com/UpayanChatterjee/hypr-session-restore/main/hypr-session-restore"

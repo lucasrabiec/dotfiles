@@ -3,10 +3,13 @@
     "layout": {
       "center": [
         {
-          "id": "omarchy.clock",
+          "id": "blacksheep.calendar",
           "format": "ddd d MMM HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "verticalFormat": "HH\n—\nmm"
+          "verticalFormat": "HH\n—\nmm",
+          "view": "month",
+          "defaultDuration": 30,
+          "layout": "classic"
         }
       ],
       "left": [
@@ -84,7 +87,12 @@
           "units": "C"
         },
         {
-          "id": "omarchy.weather"
+          "id": "io.github.calebhat.weather",
+          "unit": "metric",
+          "forecastOrbit": false,
+          "alertsEnabled": true,
+          "radarSite": "RainViewer",
+          "showBarTemp": true
         },
         {
           "id": "omarchy.agents"
@@ -99,7 +107,8 @@
       "tray": []
     },
     "position": "top",
-    "transparent": false
+    "transparent": false,
+    "centerAnchor": "blacksheep.calendar"
   },
   "idle": {
     "lock": 300,
