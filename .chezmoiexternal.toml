@@ -45,12 +45,6 @@ refreshPeriod = "168h"
 [".config/omarchy/plugins/io.github.calebhat.weather".pull]
 args = ["--ff-only"]
 
-[".local/bin/hypr-session-restore"]
-type = "file"
-url = "https://raw.githubusercontent.com/UpayanChatterjee/hypr-session-restore/main/hypr-session-restore"
-executable = true
-refreshPeriod = "168h"
-
 [".config/tmux/plugins/tpm"]
 type = "git-repo"
 url = "https://github.com/tmux-plugins/tpm.git"
