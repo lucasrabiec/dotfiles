@@ -1,0 +1,10 @@
+Źródło: https://github.com/vdesjardins/nix-config
+Folder w repozytorium: packages/skill-timewarrior-efficient-entry
+Autor (właściciel repozytorium): vdesjardins
+Licencja repozytorium: Apache-2.0
+Ostatni commit repozytorium: 2026-10-25
+Pobrano: 25.10.2026, Biblioteka skilli, https://sokolinski.com/skille/s/timewarrior-efficient-entry-512668
+
+Treść pochodzi z publicznego repozytorium i nie została zmieniona.
+Przed instalacją przejrzyj SKILL.md i wszystkie skrypty. Biblioteka niczego z paczki nie uruchamiała.
+Tekst licencji repozytorium: LICENCJA-REPOZYTORIUM.txt (z pliku LICENSE).
