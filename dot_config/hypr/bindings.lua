@@ -73,6 +73,10 @@ o.bind(
 	[[omarchy-launch-terminal bash -c 'tmux has-session 2>/dev/null || { tmux start-server; sleep 1; }; tmux attach || tmux new']]
 )
 
+-- Email: Evolution instead of Omarchy's HEY web app
+o.rebind("SUPER + SHIFT + E", "Email", "uwsm-app -- evolution")
+o.rebind("SUPER + SHIFT + ALT + E", "New email", "uwsm-app -- evolution mailto:")
+
 -- Lock screen with Scroll Lock (Fn + Del on Nova custom keyboard)
 o.bind("Scroll_Lock", "Lock system", "omarchy-system-lock")
 

@@ -1,15 +1,73 @@
 {
   "bar": {
+    "centerAnchor": "blacksheep.calendar",
     "layout": {
       "center": [
         {
-          "id": "blacksheep.calendar",
+          "defaultDuration": 30,
           "format": "ddd d MMM HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "blacksheep.calendar",
+          "layout": "classic",
           "verticalFormat": "HH\n—\nmm",
-          "view": "month",
-          "defaultDuration": 30,
-          "layout": "classic"
+          "view": "month"
+        }
+      ],
+      "centerBegin": [
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "lat": 53.01375,
+              "lon": 18.59814,
+              "name": "Torun",
+              "region": "Kujawsko-Pomorskie, PL",
+              "zone": "Europe/Warsaw"
+            },
+            {
+              "name": "Warsaw",
+              "zone": "Europe/Warsaw"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            }
+          ],
+          "id": "omarchy.elsewhen",
+          "units": "C"
+        },
+        {
+          "alertsEnabled": true,
+          "forecastOrbit": false,
+          "id": "io.github.calebhat.weather",
+          "radarSite": "RainViewer",
+          "showBarTemp": true,
+          "unit": "metric"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "gpdenny.linear"
+        },
+        {
+          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -47,68 +105,21 @@
           "showPercentage": true
         }
       ],
-      "centerBegin": [
-        {
-          "id": "omarchy.indicators"
-        }
-      ],
-      "centerEnd": [
-        {
-          "id": "omarchy.elsewhen",
-          "cities": [
-            {
-              "name": "Torun",
-              "zone": "Europe/Warsaw",
-              "lat": 53.01375,
-              "lon": 18.59814,
-              "region": "Kujawsko-Pomorskie, PL"
-            },
-            {
-              "name": "Warsaw",
-              "zone": "Europe/Warsaw"
-            },
-            {
-              "name": "Dubai",
-              "zone": "Asia/Dubai"
-            },
-            {
-              "name": "Tokyo",
-              "zone": "Asia/Tokyo"
-            },
-            {
-              "name": "Los Angeles",
-              "zone": "America/Los_Angeles"
-            },
-            {
-              "name": "New York",
-              "zone": "America/New_York"
-            }
-          ],
-          "units": "C"
-        },
-        {
-          "id": "io.github.calebhat.weather",
-          "unit": "metric",
-          "forecastOrbit": false,
-          "alertsEnabled": true,
-          "radarSite": "RainViewer",
-          "showBarTemp": true
-        },
-        {
-          "id": "omarchy.agents"
-        },
-        {
-          "id": "gpdenny.linear"
-        },
-        {
-          "id": "omarchy.system-update"
-        }
-      ],
       "tray": []
     },
     "position": "top",
-    "transparent": false,
-    "centerAnchor": "blacksheep.calendar"
+    "transparent": false
+  },
+  "dock": {
+    "pinned": [
+      "folio",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omarchy-agent",
+      "omacalc",
+      "omawrite",
+      "cliamp"
+    ]
   },
   "idle": {
     "lock": 300,

@@ -32,8 +32,3 @@ if pacman -Q gliff >/dev/null 2>&1; then
   yay -Rns --noconfirm gliff
   echo "Removed gliff..."
 fi
-
-if pacman -Q foot >/dev/null 2>&1; then
-  yay -Rns --noconfirm foot
-  echo "Removed foot..."
-fi
