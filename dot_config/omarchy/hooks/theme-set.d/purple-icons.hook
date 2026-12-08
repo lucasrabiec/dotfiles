@@ -1,0 +1,16 @@
+#!/bin/bash
+
+# Omarchy's theme-set resets the GTK icon theme to Adwaita. Switch it back to
+# Yaru purple, following the theme's light/dark mode.
+# Yaru is installed by run_once_after_install-purple-icons.sh.
+[[ -d /usr/share/icons/Yaru-purple ]] || exit 0
+
+mode=$(omarchy-theme-color --file "$HOME/.local/state/omarchy/current/theme/colors.toml" mode 2>/dev/null)
+
+if [[ $mode == "light" ]]; then
+  icons="Yaru-purple"
+else
+  icons="Yaru-purple-dark"
+fi
+
+gsettings set org.gnome.desktop.interface icon-theme "$icons"
