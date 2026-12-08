@@ -1,0 +1,5 @@
+{{- /* Dracula's gtk.css with the cyan accent (#8be9fd) swapped for purple. */ -}}
+{{- $upstream := joinPath .chezmoi.homeDir ".config/omarchy/themes/dracula/gtk.css" -}}
+{{- if stat $upstream -}}
+{{ include $upstream | replace "#8be9fd" "#bd93f9" }}
+{{- end -}}

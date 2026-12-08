@@ -1,0 +1,8 @@
+{{- /* Dracula (catlee/omarchy-dracula-theme, a chezmoi external) with
+       Dracula's signature purple as the accent instead of cyan. Rebuilt from
+       upstream on every chezmoi apply; empty until the clone exists, so a
+       fresh machine fills it on the second apply. */ -}}
+{{- $upstream := joinPath .chezmoi.homeDir ".config/omarchy/themes/dracula/colors.toml" -}}
+{{- if stat $upstream -}}
+{{ regexReplaceAll "(?m)^accent\\s*=.*$" (include $upstream) "accent = \"#bd93f9\"" }}
+{{- end -}}
