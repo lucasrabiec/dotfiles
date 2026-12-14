@@ -86,6 +86,9 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "superwhisper.pods"
+        },
+        {
           "id": "omarchy.keyboard-layout"
         },
         {
@@ -93,6 +96,9 @@
         },
         {
           "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.mv7plus"
         },
         {
           "id": "omarchy.audio"
@@ -119,7 +125,8 @@
       "omacalc",
       "omawrite",
       "cliamp"
-    ]
+    ],
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
