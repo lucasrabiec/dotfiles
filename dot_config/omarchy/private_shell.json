@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "opaque",
     "centerAnchor": "blacksheep.calendar",
     "layout": {
       "center": [
@@ -113,8 +114,7 @@
       ],
       "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "dock": {
     "pinned": [
