@@ -90,3 +90,6 @@ dist
 build/
 
 .claude/
+
+# ripgrep/fd/fff local search rules
+.ignore
