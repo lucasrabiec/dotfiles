@@ -61,6 +61,7 @@ hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/
 hl.device({ name = "apple-inc.-magic-trackpad", sensitivity = 0.1 })
 hl.device({ name = "razer-razer-deathadder-v3-pro", sensitivity = -0.1 })
+hl.device({ name = "kingsis-peripherals-zowie-gaming-mouse", sensitivity = -0.5 })
 
 -- MX Master 3S: side scroll changes workspaces only on current monitor.
 hl.device({ name = "logitech-usb-receiver-mouse", scroll_factor = 0.7 })
