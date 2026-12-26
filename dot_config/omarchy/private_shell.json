@@ -5,13 +5,14 @@
     "layout": {
       "center": [
         {
+          "id": "blacksheep.calendar",
           "defaultDuration": 30,
           "format": "ddd d MMM HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "blacksheep.calendar",
           "layout": "classic",
           "verticalFormat": "HH\n—\nmm",
-          "view": "month"
+          "view": "month",
+          "weekStartDay": "monday"
         }
       ],
       "centerBegin": [
